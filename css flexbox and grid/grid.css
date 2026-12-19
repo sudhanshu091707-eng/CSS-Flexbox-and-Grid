@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    align-items: center;
+    gap: 20px;
+    background-color: navy;
+    padding: 15px 30px;
+}
+
+
+.logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+}
+
+
+.nav-links {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: yellow;
+}
+
+
+.login a {
+    background-color: yellow;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.home {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 30px;
+    background-color: lightgray;
+    padding: 100px 40px;
+}
+
+.home-text {
+    text-align: center;
+}
+
+.home-text h1 {
+    color: navy;
+    font-size: 38px;
+}
+
+.home-text p {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.home-info {
+    background-color: navy;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+.about h1 {
+    color: navy;
+    margin-bottom: 30px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.about-box {
+    background-color: lightgray;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+.about-box h2 {
+    color: navy;
+    margin-bottom: 15px;
+}
+
+
+.courses {
+    background-color: lightgray;
+    padding: 50px;
+    text-align: center;
+}
+
+.courses h1 {
+    color: navy;
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.course-box {
+    background-color: navy;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.course-box h2 {
+    margin-bottom: 10px;
+}
+
+
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+.contact h1 {
+    color: navy;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-box {
+    background-color: lightgray;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+.contact-box h2 {
+    color: navy;
+    margin-bottom: 15px;
+}
+
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 10px;
+    background-color: navy;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
